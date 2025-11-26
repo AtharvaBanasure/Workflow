@@ -50,7 +50,7 @@ export const TriggerSheet = ({
             Select the type of trigger that you need
               <Select value={selectedTrigger} onValueChange={(value) => setSelectedTrigger(value)}>
                 <SelectTrigger className="w-full">
-                  <SelectValue placeholder="Select a fruit" />
+                  <SelectValue placeholder="Select a Event" />
                 </SelectTrigger>
                 <SelectContent>
                   <SelectGroup>
